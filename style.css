@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #000000;
+  color: #ff6161;
+  padding: 100px;
+}
+
+/* Fejléc */
+header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: rgb(150, 65, 65);
+  padding: 200px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 50px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Tartalom */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  padding: 40px;
+}
+
+.card {
+  background: rgb(106, 184, 177);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(20px);
+}
+
+/* Lábléc */
+footer {
+  background: #0e0d0d;
+  color: #862222;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
